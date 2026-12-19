@@ -1,0 +1,23 @@
+{
+ "built_utc": "2026-12-19 21:18Z",
+ "box_to": "2026-12-18",
+ "pool_file": "s1_pool_1147449_2026-10-26.xlsx",
+ "pool_date": "2026-10-26",
+ "injuries_updated": "2026-12-19T21:05Z",
+ "props_games": 4,
+ "min_gp_season": 3,
+ "n_pool": 515,
+ "n_proj": 260,
+ "n_frozen_nights": 50,
+ "n_slates": 61,
+ "upside_boost": 6.0,
+ "injuries_pulled": "2026-12-19T21:16Z",
+ "missing_history": [],
+ "teams_no_role": {
+  "player_games": 10,
+  "players": [
+   "Cam Christie"
+  ],
+  "fp": 37.0
+ }
+}
